@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14e - Fixed Facebook Header</title>
+    <style>
+        body {
+            height: 3000px;
+        }
+
+        .header {
+            position: fixed;
+            right: 0;
+            left: 0;
+            top: 0;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px;
+            border-bottom-style: solid;
+            border-bottom-color: rgba(228, 220, 220, 0.5);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: Arial;
+        }
+
+        .left-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .profile-picture {
+            width: 40px;
+            height: 40px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-right: 10px;
+        }
+
+        .name {
+            font-weight: bold;
+        }
+
+        button {
+            padding-left: 12px;
+            padding-right: 12px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            border-radius: 6px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .add-friend-btn {
+            background-color: rgb(12, 68, 254);
+            color: white;
+            margin-right: 3px;
+        }
+
+        .message-btn {
+            background-color: rgb(198, 195, 195);
+            color: white;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="left-section">
+            <img class="profile-picture" src="images/zenitsu.jpg" alt="Profile">
+
+            <div class="name">Zenitsu</div>
+        </div>
+
+        <div class="right-section">
+            <button class="add-friend-btn">Add Friend</button>
+
+            <button class="message-btn">Message</button>
+        </div>
+    </div>
+</body>
+</html>
