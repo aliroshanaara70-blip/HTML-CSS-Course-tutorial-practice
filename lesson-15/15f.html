@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15f - Product Cart with Add to Cart</title>
+    <style>
+        body {
+            height: 3000px;
+        }
+
+        .product-container {
+            display: inline-block;
+            position: relative;
+        }
+
+        .product-image {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .promotion {
+            background-color: black;
+            color: white;
+            font-family: Arial;
+            font-size: 14px;
+            position: absolute;
+            top: 10px;
+            right: 0;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            border-radius: 2px;
+        }
+
+        .bottom-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 80px;
+            background-color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .add-to-cart-btn{
+           background-color: white;
+           border: 1px solid;
+           border-color: black;
+           padding-left: 15px;
+           padding-right: 15px;
+           padding-top: 10px;
+           padding-bottom: 10px;
+           cursor: pointer;
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="product-container">
+        <img class="product-image" src="images/shirt.jpg" alt="Shirt">
+        <div class="promotion">20% OFF</div>
+        <div class="bottom-overlay">
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+</body>
+</html>

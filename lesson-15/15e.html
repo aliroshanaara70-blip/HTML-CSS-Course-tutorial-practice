@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15e - Product Discount Badge</title>
+    <style>
+        body {
+            height: 3000px;
+        }
+
+        .product-container {
+            display: inline-block;
+            position: relative;
+        }
+
+        .product-image {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .promotion {
+            background-color: black;
+            color: white;
+            font-family: Arial;
+            font-size: 14px;
+            position: absolute;
+            top: 10px;
+            right: 0;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="product-container">
+        <img class="product-image" src="images/shirt.jpg" alt="Shirt">
+        <div class="promotion">20% OFF</div>
+    </div>
+</body>
+</html>
